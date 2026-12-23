@@ -1,0 +1,12 @@
+# Additional dependencies for the examples (Python 3.12 or newer).
+# Install hdw-stock-data separately; run this file from the repository root.
+hdw-ta>=0.1.0,<0.2.0
+numpy
+pandas
+PyQt6
+plotly
+pandas-ta>=0.4.71b0
+ta
+scipy
+progressbar2
+openpyxl

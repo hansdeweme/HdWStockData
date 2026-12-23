@@ -7,9 +7,18 @@ Install the optional GUI and chart dependencies with Python 3.12 or newer:
 python -m pip install -e ".[dev,showcase]"
 ```
 
+Alternatively, install the published core package and the example requirements
+from the repository root in the same Python environment:
+
+```powershell
+py -m pip install hdw-stock-data
+py -m pip install -r examples/requirements.txt
+```
+
 The core package supports Python 3.11; the showcase uses pandas_ta, which
 requires Python 3.12 or newer. The GUI needs PyQt6. Charting also needs the dependencies imported by the local
-`ta_charts.py`: numpy, pandas, pandas_ta, plotly, ta, scipy, and progressbar2.
+`ta_charts.py`: hdw-ta, numpy, pandas, pandas_ta, plotly, ta, scipy, and progressbar2.
+Excel export also requires openpyxl. Both installation routes above include it.
 The crypto package is imported only when a crypto request runs. The local
 `stylesheet.py` supplies the original showcase's dark theme.
 

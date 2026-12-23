@@ -82,7 +82,7 @@ def main():
         for name, action in actions.items():
             before = len(figures)
             try:
-                with patch.object(pio, 'show', side_effect=capture), contextlib.redirect_stdout(io.StringIO()):
+                with patch.object(info, '_show_chart', side_effect=capture), contextlib.redirect_stdout(io.StringIO()):
                     action()
                 assert len(figures) > before, 'No figure produced'
                 if name == 'price_volume':

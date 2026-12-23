@@ -14,3 +14,14 @@ snapshots/
 !.env.example
 # Machine-specific showcase paths
 /settings.json
+
+# Temporary files and generated local data
+/tmp*/
+*.tmp
+*.log
+/Logging.txt
+/spot/
+/*-total.csv
+/enhanced.csv
+/showcase_app-codebase.txt
+/hdw_stock_data.txt

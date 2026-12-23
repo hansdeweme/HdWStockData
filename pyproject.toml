@@ -21,7 +21,7 @@ classifiers = [
 
 [project.optional-dependencies]
 dev = ["build", "twine"]
-showcase = ["PyQt6", "pandas_ta>=0.4.71b0", "plotly", "ta", "scipy", "progressbar2"]
+showcase = ["hdw-ta>=0.1.0,<0.2.0", "PyQt6", "pandas_ta>=0.4.71b0", "plotly", "ta", "scipy", "progressbar2", "openpyxl"]
 
 [project.urls]
 Homepage = "https://github.com/hansdeweme/HdWStockData"

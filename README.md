@@ -10,8 +10,18 @@ This project is independent of `hdw-crypto-data`.
 Python 3.11 or newer is required. Install from PyPI:
 
 ```powershell
-python -m pip install hdw-stock-data
+py -m pip install hdw-stock-data
 ```
+
+To run the examples, also install their additional dependencies from the
+repository root using Python 3.12 or newer:
+
+```powershell
+py -m pip install -r examples/requirements.txt
+```
+
+These include `hdw-ta` for the technical-analysis charts, PyQt6 for the GUI,
+and `openpyxl` for Excel export. Use the same Python environment for both commands.
 
 For development, run from the repository root:
 

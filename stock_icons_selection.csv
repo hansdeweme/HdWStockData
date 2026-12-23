@@ -1,0 +1,501 @@
+ticker,source_file,destination_file,basis
+AAPL,D:\Coding\forecast\gui\ticker_icons\AAPL.png,AAPL.png,Widely followed showcase selection
+MSFT,D:\Coding\forecast\gui\ticker_icons\MSFT.png,MSFT.png,Widely followed showcase selection
+NVDA,D:\Coding\forecast\gui\ticker_icons\NVDA.png,NVDA.png,Widely followed showcase selection
+AMZN,D:\Coding\forecast\gui\ticker_icons\AMZN.png,AMZN.png,Widely followed showcase selection
+GOOG,D:\Coding\forecast\gui\ticker_icons\GOOG.png,GOOG.png,Widely followed showcase selection
+GOOGL,D:\Coding\forecast\gui\ticker_icons\GOOGL.png,GOOGL.png,Widely followed showcase selection
+META,D:\Coding\forecast\gui\ticker_icons\META.png,META.png,Widely followed showcase selection
+TSLA,D:\Coding\forecast\gui\ticker_icons\TSLA.png,TSLA.png,Widely followed showcase selection
+AVGO,D:\Coding\forecast\gui\ticker_icons\AVGO.png,AVGO.png,Widely followed showcase selection
+AMD,D:\Coding\forecast\gui\ticker_icons\AMD.png,AMD.png,Widely followed showcase selection
+INTC,D:\Coding\forecast\gui\ticker_icons\INTC.png,INTC.png,Widely followed showcase selection
+MU,D:\Coding\forecast\gui\ticker_icons\MU.png,MU.png,Widely followed showcase selection
+TSM,D:\Coding\forecast\gui\ticker_icons\TSM.png,TSM.png,Widely followed showcase selection
+ASML,D:\Coding\forecast\gui\ticker_icons\ASML.png,ASML.png,Widely followed showcase selection
+ARM,D:\Coding\forecast\gui\ticker_icons\ARM.png,ARM.png,Widely followed showcase selection
+QCOM,D:\Coding\forecast\gui\ticker_icons\QCOM.png,QCOM.png,Widely followed showcase selection
+PLTR,D:\Coding\forecast\gui\ticker_icons\PLTR.png,PLTR.png,Widely followed showcase selection
+ORCL,D:\Coding\forecast\gui\ticker_icons\ORCL.png,ORCL.png,Widely followed showcase selection
+CRM,D:\Coding\forecast\gui\ticker_icons\CRM.png,CRM.png,Widely followed showcase selection
+ADBE,D:\Coding\forecast\gui\ticker_icons\ADBE.png,ADBE.png,Widely followed showcase selection
+CRWD,D:\Coding\forecast\gui\ticker_icons\CRWD.png,CRWD.png,Widely followed showcase selection
+PANW,D:\Coding\forecast\gui\ticker_icons\PANW.png,PANW.png,Widely followed showcase selection
+NET,D:\Coding\forecast\gui\ticker_icons\NET.png,NET.png,Widely followed showcase selection
+SNOW,D:\Coding\forecast\gui\ticker_icons\SNOW.png,SNOW.png,Widely followed showcase selection
+DDOG,D:\Coding\forecast\gui\ticker_icons\DDOG.png,DDOG.png,Widely followed showcase selection
+SHOP,D:\Coding\forecast\gui\ticker_icons\SHOP.png,SHOP.png,Widely followed showcase selection
+UBER,D:\Coding\forecast\gui\ticker_icons\UBER.png,UBER.png,Widely followed showcase selection
+ABNB,D:\Coding\forecast\gui\ticker_icons\ABNB.png,ABNB.png,Widely followed showcase selection
+COIN,D:\Coding\forecast\gui\ticker_icons\COIN.png,COIN.png,Widely followed showcase selection
+MSTR,D:\Coding\forecast\gui\ticker_icons\MSTR.png,MSTR.png,Widely followed showcase selection
+HOOD,D:\Coding\forecast\gui\ticker_icons\HOOD.png,HOOD.png,Widely followed showcase selection
+SOFI,D:\Coding\forecast\gui\ticker_icons\SOFI.png,SOFI.png,Widely followed showcase selection
+PYPL,D:\Coding\forecast\gui\ticker_icons\PYPL.png,PYPL.png,Widely followed showcase selection
+SQ,D:\Coding\forecast\gui\ticker_icons\SQ.png,SQ.png,Widely followed showcase selection
+AFRM,D:\Coding\forecast\gui\ticker_icons\AFRM.png,AFRM.png,Widely followed showcase selection
+UPST,D:\Coding\forecast\gui\ticker_icons\UPST.png,UPST.png,Widely followed showcase selection
+RKLB,D:\Coding\forecast\gui\ticker_icons\RKLB.png,RKLB.png,Widely followed showcase selection
+ASTS,D:\Coding\forecast\gui\ticker_icons\ASTS.png,ASTS.png,Widely followed showcase selection
+IONQ,D:\Coding\forecast\gui\ticker_icons\IONQ.png,IONQ.png,Widely followed showcase selection
+RGTI,D:\Coding\forecast\gui\ticker_icons\RGTI.png,RGTI.png,Widely followed showcase selection
+QBTS,D:\Coding\forecast\gui\ticker_icons\QBTS.png,QBTS.png,Widely followed showcase selection
+RIVN,D:\Coding\forecast\gui\ticker_icons\RIVN.png,RIVN.png,Widely followed showcase selection
+LCID,D:\Coding\forecast\gui\ticker_icons\LCID.png,LCID.png,Widely followed showcase selection
+NIO,D:\Coding\forecast\gui\ticker_icons\NIO.png,NIO.png,Widely followed showcase selection
+XPEV,D:\Coding\forecast\gui\ticker_icons\XPEV.png,XPEV.png,Widely followed showcase selection
+LI,D:\Coding\forecast\gui\ticker_icons\LI.png,LI.png,Widely followed showcase selection
+BABA,D:\Coding\forecast\gui\ticker_icons\BABA.png,BABA.png,Widely followed showcase selection
+JD,D:\Coding\forecast\gui\ticker_icons\JD.png,JD.png,Widely followed showcase selection
+PDD,D:\Coding\forecast\gui\ticker_icons\PDD.png,PDD.png,Widely followed showcase selection
+BIDU,D:\Coding\forecast\gui\ticker_icons\BIDU.png,BIDU.png,Widely followed showcase selection
+BILI,D:\Coding\forecast\gui\ticker_icons\BILI.png,BILI.png,Widely followed showcase selection
+TCEHY,D:\Coding\forecast\gui\ticker_icons\TCEHY.png,TCEHY.png,Widely followed showcase selection
+MELI,D:\Coding\forecast\gui\ticker_icons\MELI.png,MELI.png,Widely followed showcase selection
+SE,D:\Coding\forecast\gui\ticker_icons\SE.png,SE.png,Widely followed showcase selection
+NU,D:\Coding\forecast\gui\ticker_icons\NU.png,NU.png,Widely followed showcase selection
+GRAB,D:\Coding\forecast\gui\ticker_icons\GRAB.png,GRAB.png,Widely followed showcase selection
+DKNG,D:\Coding\forecast\gui\ticker_icons\DKNG.png,DKNG.png,Widely followed showcase selection
+RBLX,D:\Coding\forecast\gui\ticker_icons\RBLX.png,RBLX.png,Widely followed showcase selection
+U,D:\Coding\forecast\gui\ticker_icons\U.png,U.png,Widely followed showcase selection
+PATH,D:\Coding\forecast\gui\ticker_icons\PATH.png,PATH.png,Widely followed showcase selection
+AI,D:\Coding\forecast\gui\ticker_icons\AI.png,AI.png,Widely followed showcase selection
+SOUN,D:\Coding\forecast\gui\ticker_icons\SOUN.png,SOUN.png,Widely followed showcase selection
+BBAI,D:\Coding\forecast\gui\ticker_icons\BBAI.png,BBAI.png,Widely followed showcase selection
+HIMS,D:\Coding\forecast\gui\ticker_icons\HIMS.png,HIMS.png,Widely followed showcase selection
+RXRX,D:\Coding\forecast\gui\ticker_icons\RXRX.png,RXRX.png,Widely followed showcase selection
+CRSP,D:\Coding\forecast\gui\ticker_icons\CRSP.png,CRSP.png,Widely followed showcase selection
+NTLA,D:\Coding\forecast\gui\ticker_icons\NTLA.png,NTLA.png,Widely followed showcase selection
+BEAM,D:\Coding\forecast\gui\ticker_icons\BEAM.png,BEAM.png,Widely followed showcase selection
+MRNA,D:\Coding\forecast\gui\ticker_icons\MRNA.png,MRNA.png,Widely followed showcase selection
+BNTX,D:\Coding\forecast\gui\ticker_icons\BNTX.png,BNTX.png,Widely followed showcase selection
+GME,D:\Coding\forecast\gui\ticker_icons\GME.png,GME.png,Widely followed showcase selection
+AMC,D:\Coding\forecast\gui\ticker_icons\AMC.png,AMC.png,Widely followed showcase selection
+MARA,D:\Coding\forecast\gui\ticker_icons\MARA.png,MARA.png,Widely followed showcase selection
+RIOT,D:\Coding\forecast\gui\ticker_icons\RIOT.png,RIOT.png,Widely followed showcase selection
+CLSK,D:\Coding\forecast\gui\ticker_icons\CLSK.png,CLSK.png,Widely followed showcase selection
+IREN,D:\Coding\forecast\gui\ticker_icons\IREN.png,IREN.png,Widely followed showcase selection
+WULF,D:\Coding\forecast\gui\ticker_icons\WULF.png,WULF.png,Widely followed showcase selection
+CIFR,D:\Coding\forecast\gui\ticker_icons\CIFR.png,CIFR.png,Widely followed showcase selection
+SMCI,D:\Coding\forecast\gui\ticker_icons\SMCI.png,SMCI.png,Widely followed showcase selection
+DELL,D:\Coding\forecast\gui\ticker_icons\DELL.png,DELL.png,Widely followed showcase selection
+HPE,D:\Coding\forecast\gui\ticker_icons\HPE.png,HPE.png,Widely followed showcase selection
+VRT,D:\Coding\forecast\gui\ticker_icons\VRT.png,VRT.png,Widely followed showcase selection
+APP,D:\Coding\forecast\gui\ticker_icons\APP.png,APP.png,Widely followed showcase selection
+TTD,D:\Coding\forecast\gui\ticker_icons\TTD.png,TTD.png,Widely followed showcase selection
+ROKU,D:\Coding\forecast\gui\ticker_icons\ROKU.png,ROKU.png,Widely followed showcase selection
+SPOT,D:\Coding\forecast\gui\ticker_icons\SPOT.png,SPOT.png,Widely followed showcase selection
+NFLX,D:\Coding\forecast\gui\ticker_icons\NFLX.png,NFLX.png,Widely followed showcase selection
+DIS,D:\Coding\forecast\gui\ticker_icons\DIS.png,DIS.png,Widely followed showcase selection
+WBD,D:\Coding\forecast\gui\ticker_icons\WBD.png,WBD.png,Widely followed showcase selection
+PINS,D:\Coding\forecast\gui\ticker_icons\PINS.png,PINS.png,Widely followed showcase selection
+SNAP,D:\Coding\forecast\gui\ticker_icons\SNAP.png,SNAP.png,Widely followed showcase selection
+ZM,D:\Coding\forecast\gui\ticker_icons\ZM.png,ZM.png,Widely followed showcase selection
+DOCU,D:\Coding\forecast\gui\ticker_icons\DOCU.png,DOCU.png,Widely followed showcase selection
+TWLO,D:\Coding\forecast\gui\ticker_icons\TWLO.png,TWLO.png,Widely followed showcase selection
+OKTA,D:\Coding\forecast\gui\ticker_icons\OKTA.png,OKTA.png,Widely followed showcase selection
+ZS,D:\Coding\forecast\gui\ticker_icons\ZS.png,ZS.png,Widely followed showcase selection
+MDB,D:\Coding\forecast\gui\ticker_icons\MDB.png,MDB.png,Widely followed showcase selection
+CFLT,D:\Coding\forecast\gui\ticker_icons\CFLT.png,CFLT.png,Widely followed showcase selection
+F,D:\Coding\forecast\gui\ticker_icons\F.png,F.png,Widely followed showcase selection
+GM,D:\Coding\forecast\gui\ticker_icons\GM.png,GM.png,Widely followed showcase selection
+RACE,D:\Coding\forecast\gui\ticker_icons\RACE.png,RACE.png,Widely followed showcase selection
+TM,D:\Coding\forecast\gui\ticker_icons\TM.png,TM.png,Widely followed showcase selection
+HMC,D:\Coding\forecast\gui\ticker_icons\HMC.png,HMC.png,Widely followed showcase selection
+STLA,D:\Coding\forecast\gui\ticker_icons\STLA.png,STLA.png,Widely followed showcase selection
+NKE,D:\Coding\forecast\gui\ticker_icons\NKE.png,NKE.png,Widely followed showcase selection
+LULU,D:\Coding\forecast\gui\ticker_icons\LULU.png,LULU.png,Widely followed showcase selection
+SBUX,D:\Coding\forecast\gui\ticker_icons\SBUX.png,SBUX.png,Widely followed showcase selection
+CMG,D:\Coding\forecast\gui\ticker_icons\CMG.png,CMG.png,Widely followed showcase selection
+CAVA,D:\Coding\forecast\gui\ticker_icons\CAVA.png,CAVA.png,Widely followed showcase selection
+CELH,D:\Coding\forecast\gui\ticker_icons\CELH.png,CELH.png,Widely followed showcase selection
+BROS,D:\Coding\forecast\gui\ticker_icons\BROS.png,BROS.png,Widely followed showcase selection
+CHWY,D:\Coding\forecast\gui\ticker_icons\CHWY.png,CHWY.png,Widely followed showcase selection
+CVNA,D:\Coding\forecast\gui\ticker_icons\CVNA.png,CVNA.png,Widely followed showcase selection
+CAR,D:\Coding\forecast\gui\ticker_icons\CAR.png,CAR.png,Widely followed showcase selection
+CCL,D:\Coding\forecast\gui\ticker_icons\CCL.png,CCL.png,Widely followed showcase selection
+RCL,D:\Coding\forecast\gui\ticker_icons\RCL.png,RCL.png,Widely followed showcase selection
+NCLH,D:\Coding\forecast\gui\ticker_icons\NCLH.png,NCLH.png,Widely followed showcase selection
+DAL,D:\Coding\forecast\gui\ticker_icons\DAL.png,DAL.png,Widely followed showcase selection
+UAL,D:\Coding\forecast\gui\ticker_icons\UAL.png,UAL.png,Widely followed showcase selection
+AAL,D:\Coding\forecast\gui\ticker_icons\AAL.png,AAL.png,Widely followed showcase selection
+LUV,D:\Coding\forecast\gui\ticker_icons\LUV.png,LUV.png,Widely followed showcase selection
+BA,D:\Coding\forecast\gui\ticker_icons\BA.png,BA.png,Widely followed showcase selection
+GE,D:\Coding\forecast\gui\ticker_icons\GE.png,GE.png,Widely followed showcase selection
+RTX,D:\Coding\forecast\gui\ticker_icons\RTX.png,RTX.png,Widely followed showcase selection
+LMT,D:\Coding\forecast\gui\ticker_icons\LMT.png,LMT.png,Widely followed showcase selection
+NOC,D:\Coding\forecast\gui\ticker_icons\NOC.png,NOC.png,Widely followed showcase selection
+XOM,D:\Coding\forecast\gui\ticker_icons\XOM.png,XOM.png,Widely followed showcase selection
+CVX,D:\Coding\forecast\gui\ticker_icons\CVX.png,CVX.png,Widely followed showcase selection
+OXY,D:\Coding\forecast\gui\ticker_icons\OXY.png,OXY.png,Widely followed showcase selection
+COP,D:\Coding\forecast\gui\ticker_icons\COP.png,COP.png,Widely followed showcase selection
+SLB,D:\Coding\forecast\gui\ticker_icons\SLB.png,SLB.png,Widely followed showcase selection
+FSLR,D:\Coding\forecast\gui\ticker_icons\FSLR.png,FSLR.png,Widely followed showcase selection
+ENPH,D:\Coding\forecast\gui\ticker_icons\ENPH.png,ENPH.png,Widely followed showcase selection
+SEDG,D:\Coding\forecast\gui\ticker_icons\SEDG.png,SEDG.png,Widely followed showcase selection
+RUN,D:\Coding\forecast\gui\ticker_icons\RUN.png,RUN.png,Widely followed showcase selection
+BE,D:\Coding\forecast\gui\ticker_icons\BE.png,BE.png,Widely followed showcase selection
+PLUG,D:\Coding\forecast\gui\ticker_icons\PLUG.png,PLUG.png,Widely followed showcase selection
+FCEL,D:\Coding\forecast\gui\ticker_icons\FCEL.png,FCEL.png,Widely followed showcase selection
+CCJ,D:\Coding\forecast\gui\ticker_icons\CCJ.png,CCJ.png,Widely followed showcase selection
+UEC,D:\Coding\forecast\gui\ticker_icons\UEC.png,UEC.png,Widely followed showcase selection
+WMT,D:\Coding\forecast\gui\ticker_icons\WMT.png,WMT.png,Widely followed showcase selection
+COST,D:\Coding\forecast\gui\ticker_icons\COST.png,COST.png,Widely followed showcase selection
+TGT,D:\Coding\forecast\gui\ticker_icons\TGT.png,TGT.png,Widely followed showcase selection
+HD,D:\Coding\forecast\gui\ticker_icons\HD.png,HD.png,Widely followed showcase selection
+LOW,D:\Coding\forecast\gui\ticker_icons\LOW.png,LOW.png,Widely followed showcase selection
+KO,D:\Coding\forecast\gui\ticker_icons\KO.png,KO.png,Widely followed showcase selection
+PEP,D:\Coding\forecast\gui\ticker_icons\PEP.png,PEP.png,Widely followed showcase selection
+MCD,D:\Coding\forecast\gui\ticker_icons\MCD.png,MCD.png,Widely followed showcase selection
+JNJ,D:\Coding\forecast\gui\ticker_icons\JNJ.png,JNJ.png,Widely followed showcase selection
+PFE,D:\Coding\forecast\gui\ticker_icons\PFE.png,PFE.png,Widely followed showcase selection
+LLY,D:\Coding\forecast\gui\ticker_icons\LLY.png,LLY.png,Widely followed showcase selection
+NVO,D:\Coding\forecast\gui\ticker_icons\NVO.png,NVO.png,Widely followed showcase selection
+UNH,D:\Coding\forecast\gui\ticker_icons\UNH.png,UNH.png,Widely followed showcase selection
+CVS,D:\Coding\forecast\gui\ticker_icons\CVS.png,CVS.png,Widely followed showcase selection
+JPM,D:\Coding\forecast\gui\ticker_icons\JPM.png,JPM.png,Widely followed showcase selection
+BAC,D:\Coding\forecast\gui\ticker_icons\BAC.png,BAC.png,Widely followed showcase selection
+C,D:\Coding\forecast\gui\ticker_icons\C.png,C.png,Widely followed showcase selection
+WFC,D:\Coding\forecast\gui\ticker_icons\WFC.png,WFC.png,Widely followed showcase selection
+GS,D:\Coding\forecast\gui\ticker_icons\GS.png,GS.png,Widely followed showcase selection
+MS,D:\Coding\forecast\gui\ticker_icons\MS.png,MS.png,Widely followed showcase selection
+V,D:\Coding\forecast\gui\ticker_icons\V.png,V.png,Widely followed showcase selection
+MA,D:\Coding\forecast\gui\ticker_icons\MA.png,MA.png,Widely followed showcase selection
+AXP,D:\Coding\forecast\gui\ticker_icons\AXP.png,AXP.png,Widely followed showcase selection
+BRK.B,D:\Coding\forecast\gui\ticker_icons\BRKB.png,BRK.B.png,Widely followed showcase selection
+BRK.A,D:\Coding\forecast\gui\ticker_icons\BRKA.png,BRK.A.png,Widely followed showcase selection
+SCHW,D:\Coding\forecast\gui\ticker_icons\SCHW.png,SCHW.png,Widely followed showcase selection
+BLK,D:\Coding\forecast\gui\ticker_icons\BLK.png,BLK.png,Widely followed showcase selection
+BX,D:\Coding\forecast\gui\ticker_icons\BX.png,BX.png,Widely followed showcase selection
+T,D:\Coding\forecast\gui\ticker_icons\T.png,T.png,Widely followed showcase selection
+VZ,D:\Coding\forecast\gui\ticker_icons\VZ.png,VZ.png,Widely followed showcase selection
+TMUS,D:\Coding\forecast\gui\ticker_icons\TMUS.png,TMUS.png,Widely followed showcase selection
+IBM,D:\Coding\forecast\gui\ticker_icons\IBM.png,IBM.png,Widely followed showcase selection
+CSCO,D:\Coding\forecast\gui\ticker_icons\CSCO.png,CSCO.png,Widely followed showcase selection
+AMAT,D:\Coding\forecast\gui\ticker_icons\AMAT.png,AMAT.png,Widely followed showcase selection
+LRCX,D:\Coding\forecast\gui\ticker_icons\LRCX.png,LRCX.png,Widely followed showcase selection
+KLAC,D:\Coding\forecast\gui\ticker_icons\KLAC.png,KLAC.png,Widely followed showcase selection
+TXN,D:\Coding\forecast\gui\ticker_icons\TXN.png,TXN.png,Widely followed showcase selection
+ADI,D:\Coding\forecast\gui\ticker_icons\ADI.png,ADI.png,Widely followed showcase selection
+NXPI,D:\Coding\forecast\gui\ticker_icons\NXPI.png,NXPI.png,Widely followed showcase selection
+ON,D:\Coding\forecast\gui\ticker_icons\ON.png,ON.png,Widely followed showcase selection
+MRVL,D:\Coding\forecast\gui\ticker_icons\MRVL.png,MRVL.png,Widely followed showcase selection
+DUOL,D:\Coding\forecast\gui\ticker_icons\DUOL.png,DUOL.png,Widely followed showcase selection
+FUBO,D:\Coding\forecast\gui\ticker_icons\FUBO.png,FUBO.png,Widely followed showcase selection
+OPEN,D:\Coding\forecast\gui\ticker_icons\OPEN.png,OPEN.png,Widely followed showcase selection
+ACHR,D:\Coding\forecast\gui\ticker_icons\ACHR.png,ACHR.png,Widely followed showcase selection
+JOBY,D:\Coding\forecast\gui\ticker_icons\JOBY.png,JOBY.png,Widely followed showcase selection
+WING,D:\Coding\forecast\gui\ticker_icons\WING.png,WING.png,Widely followed showcase selection
+WIX,D:\Coding\forecast\gui\ticker_icons\WIX.png,WIX.png,Widely followed showcase selection
+ETSY,D:\Coding\forecast\gui\ticker_icons\ETSY.png,ETSY.png,Widely followed showcase selection
+EBAY,D:\Coding\forecast\gui\ticker_icons\EBAY.png,EBAY.png,Widely followed showcase selection
+YETI,D:\Coding\forecast\gui\ticker_icons\YETI.png,YETI.png,Widely followed showcase selection
+CROX,D:\Coding\forecast\gui\ticker_icons\CROX.png,CROX.png,Widely followed showcase selection
+ABBV,D:\Coding\forecast\gui\ticker_icons\ABBV.png,ABBV.png,Largest companies by market capitalization
+CAT,D:\Coding\forecast\gui\ticker_icons\CAT.png,CAT.png,Largest companies by market capitalization
+HSBC,D:\Coding\forecast\gui\ticker_icons\HSBC.png,HSBC.png,Largest companies by market capitalization
+MRK,D:\Coding\forecast\gui\ticker_icons\MRK.png,MRK.png,Largest companies by market capitalization
+PG,D:\Coding\forecast\gui\ticker_icons\PG.png,PG.png,Largest companies by market capitalization
+PM,D:\Coding\forecast\gui\ticker_icons\PM.png,PM.png,Largest companies by market capitalization
+RY,D:\Coding\forecast\gui\ticker_icons\RY.png,RY.png,Largest companies by market capitalization
+SHEL,D:\Coding\forecast\gui\ticker_icons\SHEL.png,SHEL.png,Largest companies by market capitalization
+MUFG,D:\Coding\forecast\gui\ticker_icons\MUFG.png,MUFG.png,Largest companies by market capitalization
+NVS,D:\Coding\forecast\gui\ticker_icons\NVS.png,NVS.png,Largest companies by market capitalization
+ANET,D:\Coding\forecast\gui\ticker_icons\ANET.png,ANET.png,Largest companies by market capitalization
+AZN,D:\Coding\forecast\gui\ticker_icons\AZN.png,AZN.png,Largest companies by market capitalization
+SAP,D:\Coding\forecast\gui\ticker_icons\SAP.png,SAP.png,Largest companies by market capitalization
+TMO,D:\Coding\forecast\gui\ticker_icons\TMO.png,TMO.png,Largest companies by market capitalization
+BHP,D:\Coding\forecast\gui\ticker_icons\BHP.png,BHP.png,Largest companies by market capitalization
+SAN,D:\Coding\forecast\gui\ticker_icons\SAN.png,SAN.png,Largest companies by market capitalization
+LIN,D:\Coding\forecast\gui\ticker_icons\LIN.png,LIN.png,Largest companies by market capitalization
+APH,D:\Coding\forecast\gui\ticker_icons\APH.png,APH.png,Largest companies by market capitalization
+AMGN,D:\Coding\forecast\gui\ticker_icons\AMGN.png,AMGN.png,Largest companies by market capitalization
+TTE,D:\Coding\forecast\gui\ticker_icons\TTE.png,TTE.png,Largest companies by market capitalization
+TD,D:\Coding\forecast\gui\ticker_icons\TD.png,TD.png,Largest companies by market capitalization
+STX,D:\Coding\forecast\gui\ticker_icons\STX.png,STX.png,Largest companies by market capitalization
+DE,D:\Coding\forecast\gui\ticker_icons\DE.png,DE.png,Largest companies by market capitalization
+GILD,D:\Coding\forecast\gui\ticker_icons\GILD.png,GILD.png,Largest companies by market capitalization
+ABT,D:\Coding\forecast\gui\ticker_icons\ABT.png,ABT.png,Largest companies by market capitalization
+NEE,D:\Coding\forecast\gui\ticker_icons\NEE.png,NEE.png,Largest companies by market capitalization
+RIO,D:\Coding\forecast\gui\ticker_icons\RIO.png,RIO.png,Largest companies by market capitalization
+WELL,D:\Coding\forecast\gui\ticker_icons\WELL.png,WELL.png,Largest companies by market capitalization
+SMFG,D:\Coding\forecast\gui\ticker_icons\SMFG.png,SMFG.png,Largest companies by market capitalization
+UNP,D:\Coding\forecast\gui\ticker_icons\UNP.png,UNP.png,Largest companies by market capitalization
+UBS,D:\Coding\forecast\gui\ticker_icons\UBS.png,UBS.png,Largest companies by market capitalization
+ETN,D:\Coding\forecast\gui\ticker_icons\ETN.png,ETN.png,Largest companies by market capitalization
+SCCO,D:\Coding\forecast\gui\ticker_icons\SCCO.png,SCCO.png,Largest companies by market capitalization
+BBVA,D:\Coding\forecast\gui\ticker_icons\BBVA.png,BBVA.png,Largest companies by market capitalization
+WDC,D:\Coding\forecast\gui\ticker_icons\WDC.png,WDC.png,Largest companies by market capitalization
+BUD,D:\Coding\forecast\gui\ticker_icons\BUD.png,BUD.png,Largest companies by market capitalization
+GLW,D:\Coding\forecast\gui\ticker_icons\GLW.png,GLW.png,Largest companies by market capitalization
+DHR,D:\Coding\forecast\gui\ticker_icons\DHR.png,DHR.png,Largest companies by market capitalization
+SONY,D:\Coding\forecast\gui\ticker_icons\SONY.png,SONY.png,Largest companies by market capitalization
+TJX,D:\Coding\forecast\gui\ticker_icons\TJX.png,TJX.png,Largest companies by market capitalization
+NOW,D:\Coding\forecast\gui\ticker_icons\NOW.png,NOW.png,Largest companies by market capitalization
+MFG,D:\Coding\forecast\gui\ticker_icons\MFG.png,MFG.png,Largest companies by market capitalization
+NEM,D:\Coding\forecast\gui\ticker_icons\NEM.png,NEM.png,Largest companies by market capitalization
+UL,D:\Coding\forecast\gui\ticker_icons\UL.png,UL.png,Largest companies by market capitalization
+PBR,D:\Coding\forecast\gui\ticker_icons\PBR.png,PBR.png,Largest companies by market capitalization
+PLD,D:\Coding\forecast\gui\ticker_icons\PLD.png,PLD.png,Largest companies by market capitalization
+BKNG,D:\Coding\forecast\gui\ticker_icons\BKNG.png,BKNG.png,Largest companies by market capitalization
+VRTX,D:\Coding\forecast\gui\ticker_icons\VRTX.png,VRTX.png,Largest companies by market capitalization
+CB,D:\Coding\forecast\gui\ticker_icons\CB.png,CB.png,Largest companies by market capitalization
+ISRG,D:\Coding\forecast\gui\ticker_icons\ISRG.png,ISRG.png,Largest companies by market capitalization
+BMY,D:\Coding\forecast\gui\ticker_icons\BMY.png,BMY.png,Largest companies by market capitalization
+COF,D:\Coding\forecast\gui\ticker_icons\COF.png,COF.png,Largest companies by market capitalization
+PGR,D:\Coding\forecast\gui\ticker_icons\PGR.png,PGR.png,Largest companies by market capitalization
+BMO,D:\Coding\forecast\gui\ticker_icons\BMO.png,BMO.png,Largest companies by market capitalization
+SPGI,D:\Coding\forecast\gui\ticker_icons\SPGI.png,SPGI.png,Largest companies by market capitalization
+PH,D:\Coding\forecast\gui\ticker_icons\PH.png,PH.png,Largest companies by market capitalization
+BTI,D:\Coding\forecast\gui\ticker_icons\BTI.png,BTI.png,Largest companies by market capitalization
+BP,D:\Coding\forecast\gui\ticker_icons\BP.png,BP.png,Largest companies by market capitalization
+MDT,D:\Coding\forecast\gui\ticker_icons\MDT.png,MDT.png,Largest companies by market capitalization
+MO,D:\Coding\forecast\gui\ticker_icons\MO.png,MO.png,Largest companies by market capitalization
+FTNT,D:\Coding\forecast\gui\ticker_icons\FTNT.png,FTNT.png,Largest companies by market capitalization
+HDB,D:\Coding\forecast\gui\ticker_icons\HDB.png,HDB.png,Largest companies by market capitalization
+BNS,D:\Coding\forecast\gui\ticker_icons\BNS.png,BNS.png,Largest companies by market capitalization
+ACN,D:\Coding\forecast\gui\ticker_icons\ACN.png,ACN.png,Largest companies by market capitalization
+VLO,D:\Coding\forecast\gui\ticker_icons\VLO.png,VLO.png,Largest companies by market capitalization
+MPC,D:\Coding\forecast\gui\ticker_icons\MPC.png,MPC.png,Largest companies by market capitalization
+BNY,D:\Coding\forecast\gui\ticker_icons\BNY.png,BNY.png,Largest companies by market capitalization
+ADP,D:\Coding\forecast\gui\ticker_icons\ADP.png,ADP.png,Largest companies by market capitalization
+EQNR,D:\Coding\forecast\gui\ticker_icons\EQNR.png,EQNR.png,Largest companies by market capitalization
+ING,D:\Coding\forecast\gui\ticker_icons\ING.png,ING.png,Largest companies by market capitalization
+SYK,D:\Coding\forecast\gui\ticker_icons\SYK.png,SYK.png,Largest companies by market capitalization
+ENB,D:\Coding\forecast\gui\ticker_icons\ENB.png,ENB.png,Largest companies by market capitalization
+CM,D:\Coding\forecast\gui\ticker_icons\CM.png,CM.png,Largest companies by market capitalization
+IBN,D:\Coding\forecast\gui\ticker_icons\IBN.png,IBN.png,Largest companies by market capitalization
+PSX,D:\Coding\forecast\gui\ticker_icons\PSX.png,PSX.png,Largest companies by market capitalization
+MCK,D:\Coding\forecast\gui\ticker_icons\MCK.png,MCK.png,Largest companies by market capitalization
+EQIX,D:\Coding\forecast\gui\ticker_icons\EQIX.png,EQIX.png,Largest companies by market capitalization
+FCX,D:\Coding\forecast\gui\ticker_icons\FCX.png,FCX.png,Largest companies by market capitalization
+SNY,D:\Coding\forecast\gui\ticker_icons\SNY.png,SNY.png,Largest companies by market capitalization
+AEM,D:\Coding\forecast\gui\ticker_icons\AEM.png,AEM.png,Largest companies by market capitalization
+CEG,D:\Coding\forecast\gui\ticker_icons\CEG.png,CEG.png,Largest companies by market capitalization
+SO,D:\Coding\forecast\gui\ticker_icons\SO.png,SO.png,Largest companies by market capitalization
+CME,D:\Coding\forecast\gui\ticker_icons\CME.png,CME.png,Largest companies by market capitalization
+USB,D:\Coding\forecast\gui\ticker_icons\USB.png,USB.png,Largest companies by market capitalization
+PNC,D:\Coding\forecast\gui\ticker_icons\PNC.png,PNC.png,Largest companies by market capitalization
+TT,D:\Coding\forecast\gui\ticker_icons\TT.png,TT.png,Largest companies by market capitalization
+ITUB,D:\Coding\forecast\gui\ticker_icons\ITUB.png,ITUB.png,Largest companies by market capitalization
+GD,D:\Coding\forecast\gui\ticker_icons\GD.png,GD.png,Largest companies by market capitalization
+GSK,D:\Coding\forecast\gui\ticker_icons\GSK.png,GSK.png,Largest companies by market capitalization
+DUK,D:\Coding\forecast\gui\ticker_icons\DUK.png,DUK.png,Largest companies by market capitalization
+HCA,D:\Coding\forecast\gui\ticker_icons\HCA.png,HCA.png,Largest companies by market capitalization
+HWM,D:\Coding\forecast\gui\ticker_icons\HWM.png,HWM.png,Largest companies by market capitalization
+ELV,D:\Coding\forecast\gui\ticker_icons\ELV.png,ELV.png,Largest companies by market capitalization
+KKR,D:\Coding\forecast\gui\ticker_icons\KKR.png,KKR.png,Largest companies by market capitalization
+CSX,D:\Coding\forecast\gui\ticker_icons\CSX.png,CSX.png,Largest companies by market capitalization
+BCS,D:\Coding\forecast\gui\ticker_icons\BCS.png,BCS.png,Largest companies by market capitalization
+CMCSA,D:\Coding\forecast\gui\ticker_icons\CMCSA.png,CMCSA.png,Largest companies by market capitalization
+WMB,D:\Coding\forecast\gui\ticker_icons\WMB.png,WMB.png,Largest companies by market capitalization
+JCI,D:\Coding\forecast\gui\ticker_icons\JCI.png,JCI.png,Largest companies by market capitalization
+ICE,D:\Coding\forecast\gui\ticker_icons\ICE.png,ICE.png,Largest companies by market capitalization
+DASH,D:\Coding\forecast\gui\ticker_icons\DASH.png,DASH.png,Largest companies by market capitalization
+MAR,D:\Coding\forecast\gui\ticker_icons\MAR.png,MAR.png,Largest companies by market capitalization
+LYG,D:\Coding\forecast\gui\ticker_icons\LYG.png,LYG.png,Largest companies by market capitalization
+INTU,D:\Coding\forecast\gui\ticker_icons\INTU.png,INTU.png,Largest companies by market capitalization
+ASX,D:\Coding\forecast\gui\ticker_icons\ASX.png,ASX.png,Largest companies by market capitalization
+WM,D:\Coding\forecast\gui\ticker_icons\WM.png,WM.png,Largest companies by market capitalization
+UPS,D:\Coding\forecast\gui\ticker_icons\UPS.png,UPS.png,Largest companies by market capitalization
+MMM,D:\Coding\forecast\gui\ticker_icons\MMM.png,MMM.png,Largest companies by market capitalization
+MNST,D:\Coding\forecast\gui\ticker_icons\MNST.png,MNST.png,Largest companies by market capitalization
+EMR,D:\Coding\forecast\gui\ticker_icons\EMR.png,EMR.png,Largest companies by market capitalization
+EPD,D:\Coding\forecast\gui\ticker_icons\EPD.png,EPD.png,Largest companies by market capitalization
+LITE,D:\Coding\forecast\gui\ticker_icons\LITE.png,LITE.png,Largest companies by market capitalization
+AMT,D:\Coding\forecast\gui\ticker_icons\AMT.png,AMT.png,Largest companies by market capitalization
+MCO,D:\Coding\forecast\gui\ticker_icons\MCO.png,MCO.png,Largest companies by market capitalization
+E,D:\Coding\forecast\gui\ticker_icons\E.png,E.png,Largest companies by market capitalization
+CTAS,D:\Coding\forecast\gui\ticker_icons\CTAS.png,CTAS.png,Largest companies by market capitalization
+SU,D:\Coding\forecast\gui\ticker_icons\SU.png,SU.png,Largest companies by market capitalization
+MDLZ,D:\Coding\forecast\gui\ticker_icons\MDLZ.png,MDLZ.png,Largest companies by market capitalization
+CDNS,D:\Coding\forecast\gui\ticker_icons\CDNS.png,CDNS.png,Largest companies by market capitalization
+REGN,D:\Coding\forecast\gui\ticker_icons\REGN.png,REGN.png,Largest companies by market capitalization
+SHW,D:\Coding\forecast\gui\ticker_icons\SHW.png,SHW.png,Largest companies by market capitalization
+SPG,D:\Coding\forecast\gui\ticker_icons\SPG.png,SPG.png,Largest companies by market capitalization
+ECL,D:\Coding\forecast\gui\ticker_icons\ECL.png,ECL.png,Largest companies by market capitalization
+EOG,D:\Coding\forecast\gui\ticker_icons\EOG.png,EOG.png,Largest companies by market capitalization
+MSI,D:\Coding\forecast\gui\ticker_icons\MSI.png,MSI.png,Largest companies by market capitalization
+CMI,D:\Coding\forecast\gui\ticker_icons\CMI.png,CMI.png,Largest companies by market capitalization
+ITW,D:\Coding\forecast\gui\ticker_icons\ITW.png,ITW.png,Largest companies by market capitalization
+APO,D:\Coding\forecast\gui\ticker_icons\APO.png,APO.png,Largest companies by market capitalization
+SNPS,D:\Coding\forecast\gui\ticker_icons\SNPS.png,SNPS.png,Largest companies by market capitalization
+NGG,D:\Coding\forecast\gui\ticker_icons\NGG.png,NGG.png,Largest companies by market capitalization
+DB,D:\Coding\forecast\gui\ticker_icons\DB.png,DB.png,Largest companies by market capitalization
+BAM,D:\Coding\forecast\gui\ticker_icons\BAM.png,BAM.png,Largest companies by market capitalization
+NWG,D:\Coding\forecast\gui\ticker_icons\NWG.png,NWG.png,Largest companies by market capitalization
+NTES,D:\Coding\forecast\gui\ticker_icons\NTES.png,NTES.png,Largest companies by market capitalization
+ET,D:\Coding\forecast\gui\ticker_icons\ET.png,ET.png,Largest companies by market capitalization
+CI,D:\Coding\forecast\gui\ticker_icons\CI.png,CI.png,Largest companies by market capitalization
+CNI,D:\Coding\forecast\gui\ticker_icons\CNI.png,CNI.png,Largest companies by market capitalization
+FDX,D:\Coding\forecast\gui\ticker_icons\FDX.png,FDX.png,Largest companies by market capitalization
+ROST,D:\Coding\forecast\gui\ticker_icons\ROST.png,ROST.png,Largest companies by market capitalization
+MFC,D:\Coding\forecast\gui\ticker_icons\MFC.png,MFC.png,Largest companies by market capitalization
+NSC,D:\Coding\forecast\gui\ticker_icons\NSC.png,NSC.png,Largest companies by market capitalization
+B,D:\Coding\forecast\gui\ticker_icons\B.png,B.png,Largest companies by market capitalization
+DLR,D:\Coding\forecast\gui\ticker_icons\DLR.png,DLR.png,Largest companies by market capitalization
+WPM,D:\Coding\forecast\gui\ticker_icons\WPM.png,WPM.png,Largest companies by market capitalization
+ORLY,D:\Coding\forecast\gui\ticker_icons\ORLY.png,ORLY.png,Largest companies by market capitalization
+CL,D:\Coding\forecast\gui\ticker_icons\CL.png,CL.png,Largest companies by market capitalization
+HLT,D:\Coding\forecast\gui\ticker_icons\HLT.png,HLT.png,Largest companies by market capitalization
+KMI,D:\Coding\forecast\gui\ticker_icons\KMI.png,KMI.png,Largest companies by market capitalization
+AMX,D:\Coding\forecast\gui\ticker_icons\AMX.png,AMX.png,Largest companies by market capitalization
+RSG,D:\Coding\forecast\gui\ticker_icons\RSG.png,RSG.png,Largest companies by market capitalization
+AEP,D:\Coding\forecast\gui\ticker_icons\AEP.png,AEP.png,Largest companies by market capitalization
+VALE,D:\Coding\forecast\gui\ticker_icons\VALE.png,VALE.png,Largest companies by market capitalization
+APD,D:\Coding\forecast\gui\ticker_icons\APD.png,APD.png,Largest companies by market capitalization
+PCAR,D:\Coding\forecast\gui\ticker_icons\PCAR.png,PCAR.png,Largest companies by market capitalization
+AON,D:\Coding\forecast\gui\ticker_icons\AON.png,AON.png,Largest companies by market capitalization
+ALL,D:\Coding\forecast\gui\ticker_icons\ALL.png,ALL.png,Largest companies by market capitalization
+HON,D:\Coding\forecast\gui\ticker_icons\HON.png,HON.png,Largest companies by market capitalization
+TDG,D:\Coding\forecast\gui\ticker_icons\TDG.png,TDG.png,Largest companies by market capitalization
+BSX,D:\Coding\forecast\gui\ticker_icons\BSX.png,BSX.png,Largest companies by market capitalization
+NOK,D:\Coding\forecast\gui\ticker_icons\NOK.png,NOK.png,Largest companies by market capitalization
+ARGX,D:\Coding\forecast\gui\ticker_icons\ARGX.png,ARGX.png,Largest companies by market capitalization
+MET,D:\Coding\forecast\gui\ticker_icons\MET.png,MET.png,Largest companies by market capitalization
+AJG,D:\Coding\forecast\gui\ticker_icons\AJG.png,AJG.png,Largest companies by market capitalization
+TFC,D:\Coding\forecast\gui\ticker_icons\TFC.png,TFC.png,Largest companies by market capitalization
+TEL,D:\Coding\forecast\gui\ticker_icons\TEL.png,TEL.png,Largest companies by market capitalization
+CVE,D:\Coding\forecast\gui\ticker_icons\CVE.png,CVE.png,Largest companies by market capitalization
+OKE,D:\Coding\forecast\gui\ticker_icons\OKE.png,OKE.png,Largest companies by market capitalization
+MPLX,D:\Coding\forecast\gui\ticker_icons\MPLX.png,MPLX.png,Largest companies by market capitalization
+COHR,D:\Coding\forecast\gui\ticker_icons\COHR.png,COHR.png,Largest companies by market capitalization
+TAK,D:\Coding\forecast\gui\ticker_icons\TAK.png,TAK.png,Largest companies by market capitalization
+FIX,D:\Coding\forecast\gui\ticker_icons\FIX.png,FIX.png,Largest companies by market capitalization
+TER,D:\Coding\forecast\gui\ticker_icons\TER.png,TER.png,Largest companies by market capitalization
+CRH,D:\Coding\forecast\gui\ticker_icons\CRH.png,CRH.png,Largest companies by market capitalization
+NUE,D:\Coding\forecast\gui\ticker_icons\NUE.png,NUE.png,Largest companies by market capitalization
+BKR,D:\Coding\forecast\gui\ticker_icons\BKR.png,BKR.png,Largest companies by market capitalization
+RELX,D:\Coding\forecast\gui\ticker_icons\RELX.png,RELX.png,Largest companies by market capitalization
+AFL,D:\Coding\forecast\gui\ticker_icons\AFL.png,AFL.png,Largest companies by market capitalization
+DVN,D:\Coding\forecast\gui\ticker_icons\DVN.png,DVN.png,Largest companies by market capitalization
+KEYS,D:\Coding\forecast\gui\ticker_icons\KEYS.png,KEYS.png,Largest companies by market capitalization
+LNG,D:\Coding\forecast\gui\ticker_icons\LNG.png,LNG.png,Largest companies by market capitalization
+FANG,D:\Coding\forecast\gui\ticker_icons\FANG.png,FANG.png,Largest companies by market capitalization
+D,D:\Coding\forecast\gui\ticker_icons\D.png,D.png,Largest companies by market capitalization
+FAST,D:\Coding\forecast\gui\ticker_icons\FAST.png,FAST.png,Largest companies by market capitalization
+MT,D:\Coding\forecast\gui\ticker_icons\MT.png,MT.png,Largest companies by market capitalization
+O,D:\Coding\forecast\gui\ticker_icons\O.png,O.png,Largest companies by market capitalization
+CTVA,D:\Coding\forecast\gui\ticker_icons\CTVA.png,CTVA.png,Largest companies by market capitalization
+AME,D:\Coding\forecast\gui\ticker_icons\AME.png,AME.png,Largest companies by market capitalization
+CAH,D:\Coding\forecast\gui\ticker_icons\CAH.png,CAH.png,Largest companies by market capitalization
+GRMN,D:\Coding\forecast\gui\ticker_icons\GRMN.png,GRMN.png,Largest companies by market capitalization
+SRE,D:\Coding\forecast\gui\ticker_icons\SRE.png,SRE.png,Largest companies by market capitalization
+STT,D:\Coding\forecast\gui\ticker_icons\STT.png,STT.png,Largest companies by market capitalization
+FNV,D:\Coding\forecast\gui\ticker_icons\FNV.png,FNV.png,Largest companies by market capitalization
+NDAQ,D:\Coding\forecast\gui\ticker_icons\NDAQ.png,NDAQ.png,Largest companies by market capitalization
+ETR,D:\Coding\forecast\gui\ticker_icons\ETR.png,ETR.png,Largest companies by market capitalization
+VST,D:\Coding\forecast\gui\ticker_icons\VST.png,VST.png,Largest companies by market capitalization
+FITB,D:\Coding\forecast\gui\ticker_icons\FITB.png,FITB.png,Largest companies by market capitalization
+CIEN,D:\Coding\forecast\gui\ticker_icons\CIEN.png,CIEN.png,Largest companies by market capitalization
+AMP,D:\Coding\forecast\gui\ticker_icons\AMP.png,AMP.png,Largest companies by market capitalization
+HUM,D:\Coding\forecast\gui\ticker_icons\HUM.png,HUM.png,Largest companies by market capitalization
+EW,D:\Coding\forecast\gui\ticker_icons\EW.png,EW.png,Largest companies by market capitalization
+BDX,D:\Coding\forecast\gui\ticker_icons\BDX.png,BDX.png,Largest companies by market capitalization
+DEO,D:\Coding\forecast\gui\ticker_icons\DEO.png,DEO.png,Largest companies by market capitalization
+WAB,D:\Coding\forecast\gui\ticker_icons\WAB.png,WAB.png,Largest companies by market capitalization
+ROK,D:\Coding\forecast\gui\ticker_icons\ROK.png,ROK.png,Largest companies by market capitalization
+NTRA,D:\Coding\forecast\gui\ticker_icons\NTRA.png,NTRA.png,Largest companies by market capitalization
+CARR,D:\Coding\forecast\gui\ticker_icons\CARR.png,CARR.png,Largest companies by market capitalization
+ABEV,D:\Coding\forecast\gui\ticker_icons\ABEV.png,ABEV.png,Largest companies by market capitalization
+AZO,D:\Coding\forecast\gui\ticker_icons\AZO.png,AZO.png,Largest companies by market capitalization
+STM,D:\Coding\forecast\gui\ticker_icons\STM.png,STM.png,Largest companies by market capitalization
+LHX,D:\Coding\forecast\gui\ticker_icons\LHX.png,LHX.png,Largest companies by market capitalization
+CCEP,D:\Coding\forecast\gui\ticker_icons\CCEP.png,CCEP.png,Largest companies by market capitalization
+TEAM,D:\Coding\forecast\gui\ticker_icons\TEAM.png,TEAM.png,Largest companies by market capitalization
+WDAY,D:\Coding\forecast\gui\ticker_icons\WDAY.png,WDAY.png,Largest companies by market capitalization
+EXC,D:\Coding\forecast\gui\ticker_icons\EXC.png,EXC.png,Largest companies by market capitalization
+ADSK,D:\Coding\forecast\gui\ticker_icons\ADSK.png,ADSK.png,Largest companies by market capitalization
+SLF,D:\Coding\forecast\gui\ticker_icons\SLF.png,SLF.png,Largest companies by market capitalization
+HEI,D:\Coding\forecast\gui\ticker_icons\HEI.png,HEI.png,Largest companies by market capitalization
+INFY,D:\Coding\forecast\gui\ticker_icons\INFY.png,INFY.png,Largest companies by market capitalization
+RVMD,D:\Coding\forecast\gui\ticker_icons\RVMD.png,RVMD.png,Largest companies by market capitalization
+ARES,D:\Coding\forecast\gui\ticker_icons\ARES.png,ARES.png,Largest companies by market capitalization
+IX,D:\Coding\forecast\gui\ticker_icons\IX.png,IX.png,Largest companies by market capitalization
+TEVA,D:\Coding\forecast\gui\ticker_icons\TEVA.png,TEVA.png,Largest companies by market capitalization
+IQV,D:\Coding\forecast\gui\ticker_icons\IQV.png,IQV.png,Largest companies by market capitalization
+FERG,D:\Coding\forecast\gui\ticker_icons\FERG.png,FERG.png,Largest companies by market capitalization
+FLEX,D:\Coding\forecast\gui\ticker_icons\FLEX.png,FLEX.png,Largest companies by market capitalization
+KDP,D:\Coding\forecast\gui\ticker_icons\KDP.png,KDP.png,Largest companies by market capitalization
+VEEV,D:\Coding\forecast\gui\ticker_icons\VEEV.png,VEEV.png,Largest companies by market capitalization
+ADM,D:\Coding\forecast\gui\ticker_icons\ADM.png,ADM.png,Largest companies by market capitalization
+A,D:\Coding\forecast\gui\ticker_icons\A.png,A.png,Largest companies by market capitalization
+IBKR,D:\Coding\forecast\gui\ticker_icons\IBKR.png,IBKR.png,Largest companies by market capitalization
+PAYX,D:\Coding\forecast\gui\ticker_icons\PAYX.png,PAYX.png,Largest companies by market capitalization
+PRU,D:\Coding\forecast\gui\ticker_icons\PRU.png,PRU.png,Largest companies by market capitalization
+CBRE,D:\Coding\forecast\gui\ticker_icons\CBRE.png,CBRE.png,Largest companies by market capitalization
+MSCI,D:\Coding\forecast\gui\ticker_icons\MSCI.png,MSCI.png,Largest companies by market capitalization
+MCHP,D:\Coding\forecast\gui\ticker_icons\MCHP.png,MCHP.png,Largest companies by market capitalization
+TTWO,D:\Coding\forecast\gui\ticker_icons\TTWO.png,TTWO.png,Largest companies by market capitalization
+WCN,D:\Coding\forecast\gui\ticker_icons\WCN.png,WCN.png,Largest companies by market capitalization
+VOD,D:\Coding\forecast\gui\ticker_icons\VOD.png,VOD.png,Largest companies by market capitalization
+SYY,D:\Coding\forecast\gui\ticker_icons\SYY.png,SYY.png,Largest companies by market capitalization
+CLS,D:\Coding\forecast\gui\ticker_icons\CLS.png,CLS.png,Largest companies by market capitalization
+LYV,D:\Coding\forecast\gui\ticker_icons\LYV.png,LYV.png,Largest companies by market capitalization
+AIG,D:\Coding\forecast\gui\ticker_icons\AIG.png,AIG.png,Largest companies by market capitalization
+ED,D:\Coding\forecast\gui\ticker_icons\ED.png,ED.png,Largest companies by market capitalization
+NTAP,D:\Coding\forecast\gui\ticker_icons\NTAP.png,NTAP.png,Largest companies by market capitalization
+AXON,D:\Coding\forecast\gui\ticker_icons\AXON.png,AXON.png,Largest companies by market capitalization
+DHI,D:\Coding\forecast\gui\ticker_icons\DHI.png,DHI.png,Largest companies by market capitalization
+ROP,D:\Coding\forecast\gui\ticker_icons\ROP.png,ROP.png,Largest companies by market capitalization
+NTR,D:\Coding\forecast\gui\ticker_icons\NTR.png,NTR.png,Largest companies by market capitalization
+RKT,D:\Coding\forecast\gui\ticker_icons\RKT.png,RKT.png,Largest companies by market capitalization
+ODFL,D:\Coding\forecast\gui\ticker_icons\ODFL.png,ODFL.png,Largest companies by market capitalization
+HIG,D:\Coding\forecast\gui\ticker_icons\HIG.png,HIG.png,Largest companies by market capitalization
+EC,D:\Coding\forecast\gui\ticker_icons\EC.png,EC.png,Largest companies by market capitalization
+MLM,D:\Coding\forecast\gui\ticker_icons\MLM.png,MLM.png,Largest companies by market capitalization
+FMX,D:\Coding\forecast\gui\ticker_icons\FMX.png,FMX.png,Largest companies by market capitalization
+BBD,D:\Coding\forecast\gui\ticker_icons\BBD.png,BBD.png,Largest companies by market capitalization
+PEG,D:\Coding\forecast\gui\ticker_icons\PEG.png,PEG.png,Largest companies by market capitalization
+EL,D:\Coding\forecast\gui\ticker_icons\EL.png,EL.png,Largest companies by market capitalization
+QSR,D:\Coding\forecast\gui\ticker_icons\QSR.png,QSR.png,Largest companies by market capitalization
+KR,D:\Coding\forecast\gui\ticker_icons\KR.png,KR.png,Largest companies by market capitalization
+HSY,D:\Coding\forecast\gui\ticker_icons\HSY.png,HSY.png,Largest companies by market capitalization
+MTB,D:\Coding\forecast\gui\ticker_icons\MTB.png,MTB.png,Largest companies by market capitalization
+NTRS,D:\Coding\forecast\gui\ticker_icons\NTRS.png,NTRS.png,Largest companies by market capitalization
+KGC,D:\Coding\forecast\gui\ticker_icons\KGC.png,KGC.png,Largest companies by market capitalization
+CHT,D:\Coding\forecast\gui\ticker_icons\CHT.png,CHT.png,Largest companies by market capitalization
+EME,D:\Coding\forecast\gui\ticker_icons\EME.png,EME.png,Largest companies by market capitalization
+STLD,D:\Coding\forecast\gui\ticker_icons\STLD.png,STLD.png,Largest companies by market capitalization
+ESLT,D:\Coding\forecast\gui\ticker_icons\ESLT.png,ESLT.png,Largest companies by market capitalization
+WEC,D:\Coding\forecast\gui\ticker_icons\WEC.png,WEC.png,Largest companies by market capitalization
+IRM,D:\Coding\forecast\gui\ticker_icons\IRM.png,IRM.png,Largest companies by market capitalization
+KVUE,D:\Coding\forecast\gui\ticker_icons\KVUE.png,KVUE.png,Largest companies by market capitalization
+EQT,D:\Coding\forecast\gui\ticker_icons\EQT.png,EQT.png,Largest companies by market capitalization
+EXPE,D:\Coding\forecast\gui\ticker_icons\EXPE.png,EXPE.png,Largest companies by market capitalization
+ERIC,D:\Coding\forecast\gui\ticker_icons\ERIC.png,ERIC.png,Largest companies by market capitalization
+RJF,D:\Coding\forecast\gui\ticker_icons\RJF.png,RJF.png,Largest companies by market capitalization
+JBL,D:\Coding\forecast\gui\ticker_icons\JBL.png,JBL.png,Largest companies by market capitalization
+ALNY,D:\Coding\forecast\gui\ticker_icons\ALNY.png,ALNY.png,Largest companies by market capitalization
+PUK,D:\Coding\forecast\gui\ticker_icons\PUK.png,PUK.png,Largest companies by market capitalization
+CNC,D:\Coding\forecast\gui\ticker_icons\CNC.png,CNC.png,Largest companies by market capitalization
+CQP,D:\Coding\forecast\gui\ticker_icons\CQP.png,CQP.png,Largest companies by market capitalization
+ACGL,D:\Coding\forecast\gui\ticker_icons\ACGL.png,ACGL.png,Largest companies by market capitalization
+KMB,D:\Coding\forecast\gui\ticker_icons\KMB.png,KMB.png,Largest companies by market capitalization
+TECK,D:\Coding\forecast\gui\ticker_icons\TECK.png,TECK.png,Largest companies by market capitalization
+CCI,D:\Coding\forecast\gui\ticker_icons\CCI.png,CCI.png,Largest companies by market capitalization
+BIIB,D:\Coding\forecast\gui\ticker_icons\BIIB.png,BIIB.png,Largest companies by market capitalization
+HPQ,D:\Coding\forecast\gui\ticker_icons\HPQ.png,HPQ.png,Largest companies by market capitalization
+ALC,D:\Coding\forecast\gui\ticker_icons\ALC.png,ALC.png,Largest companies by market capitalization
+NMR,D:\Coding\forecast\gui\ticker_icons\NMR.png,NMR.png,Largest companies by market capitalization
+DXCM,D:\Coding\forecast\gui\ticker_icons\DXCM.png,DXCM.png,Largest companies by market capitalization
+RMD,D:\Coding\forecast\gui\ticker_icons\RMD.png,RMD.png,Largest companies by market capitalization
+ILMN,D:\Coding\forecast\gui\ticker_icons\ILMN.png,ILMN.png,Largest companies by market capitalization
+CRDO,D:\Coding\forecast\gui\ticker_icons\CRDO.png,CRDO.png,Largest companies by market capitalization
+EXR,D:\Coding\forecast\gui\ticker_icons\EXR.png,EXR.png,Largest companies by market capitalization
+RDDT,D:\Coding\forecast\gui\ticker_icons\RDDT.png,RDDT.png,Largest companies by market capitalization
+ZTS,D:\Coding\forecast\gui\ticker_icons\ZTS.png,ZTS.png,Largest companies by market capitalization
+BAP,D:\Coding\forecast\gui\ticker_icons\BAP.png,BAP.png,Largest companies by market capitalization
+FTI,D:\Coding\forecast\gui\ticker_icons\FTI.png,FTI.png,Largest companies by market capitalization
+HAL,D:\Coding\forecast\gui\ticker_icons\HAL.png,HAL.png,Largest companies by market capitalization
+CFG,D:\Coding\forecast\gui\ticker_icons\CFG.png,CFG.png,Largest companies by market capitalization
+ROIV,D:\Coding\forecast\gui\ticker_icons\ROIV.png,ROIV.png,Largest companies by market capitalization
+CBOE,D:\Coding\forecast\gui\ticker_icons\CBOE.png,CBOE.png,Largest companies by market capitalization
+KHC,D:\Coding\forecast\gui\ticker_icons\KHC.png,KHC.png,Largest companies by market capitalization
+AEE,D:\Coding\forecast\gui\ticker_icons\AEE.png,AEE.png,Largest companies by market capitalization
+GEHC,D:\Coding\forecast\gui\ticker_icons\GEHC.png,GEHC.png,Largest companies by market capitalization
+INSM,D:\Coding\forecast\gui\ticker_icons\INSM.png,INSM.png,Largest companies by market capitalization
+TDY,D:\Coding\forecast\gui\ticker_icons\TDY.png,TDY.png,Largest companies by market capitalization
+PBA,D:\Coding\forecast\gui\ticker_icons\PBA.png,PBA.png,Largest companies by market capitalization
+LVS,D:\Coding\forecast\gui\ticker_icons\LVS.png,LVS.png,Largest companies by market capitalization
+CPRT,D:\Coding\forecast\gui\ticker_icons\CPRT.png,CPRT.png,Largest companies by market capitalization
